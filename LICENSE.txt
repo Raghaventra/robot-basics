@@ -1,0 +1,15 @@
+Robot Basics
+Copyright (c) 2027 ROBOFERN. All rights reserved.
+
+This course and everything in it (lessons, text, quizzes, games, animations,
+artwork, narration and code) belong to ROBOFERN.
+
+You may use the course by opening it at its official address:
+https://raghaventra.github.io/robot-basics/
+
+You may not copy, host, modify, sell or redistribute any part of it without
+written permission from ROBOFERN.
+
+The open-source software and fonts included in the course remain under their
+own licences. They are listed, with their full licence texts, in
+THIRD-PARTY-NOTICES.txt.
